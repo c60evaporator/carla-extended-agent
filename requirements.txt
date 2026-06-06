@@ -1,0 +1,9 @@
+opencv-python
+pygame
+shapely
+Pillow
+jupyter
+matplotlib
+setuptools
+pandas
+networkx
